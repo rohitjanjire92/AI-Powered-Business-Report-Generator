@@ -1,0 +1,7 @@
+Sample dataset verification
+Rows: 50,000
+Columns: 10
+Total Revenue (₹): 5,197,546,016.52
+Total Expenses (₹): 4,004,683,183.68
+Total Profit (₹): 1,192,862,832.84
+Missing cells: 0
